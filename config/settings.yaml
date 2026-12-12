@@ -1,0 +1,12 @@
+input_path: data/hospital_appointments_dirty.csv
+output_dir: output
+strategy: ffill_bfill
+sort_by: appointment_date
+group_by: []
+columns:
+  - wait_time_minutes
+  - appointment_status
+exclude_columns:
+  - appointment_id
+  - patient_id
+limit: null

@@ -1,0 +1,11 @@
+appointment_id,patient_id,doctor_id,appointment_date,department,wait_time_minutes,appointment_status
+A001,P101,D01,2026-01-05,Cardiology,25,Completed
+A002,P102,D01,2026-01-06,Cardiology,,Completed
+A003,P103,D01,2026-01-07,Cardiology,31,
+A004,P104,D02,2026-01-05,Neurology,18,Cancelled
+A005,P105,D02,2026-01-06,Neurology,, 
+A006,P106,D02,2026-01-07,Neurology,22,Completed
+A007,P107,D01,2026-01-08,Cardiology,,Completed
+A008,P108,D01,2026-01-09,Cardiology,29,No-show
+A009,P109,D03,2026-01-05,Orthopedics,,Completed
+A010,P110,D03,2026-01-06,Orthopedics,42,
